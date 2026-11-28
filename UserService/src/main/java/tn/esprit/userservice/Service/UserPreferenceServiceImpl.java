@@ -5,7 +5,7 @@ import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
-import tn.esprit.userservice.dto.UserPreferenceDTO;
+import tn.esprit.userservice.Dto.UserPreferenceDTO;
 import tn.esprit.userservice.Entities.User;
 import tn.esprit.userservice.Entities.UserPreference;
 import tn.esprit.userservice.Mapper.UserMapper;

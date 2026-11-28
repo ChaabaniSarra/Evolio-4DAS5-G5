@@ -4,7 +4,7 @@ package tn.esprit.userservice.Mapper;
 import tn.esprit.userservice.Dto.UserRequestDTO;
 import tn.esprit.userservice.Dto.UserResponseDTO;
 import tn.esprit.userservice.Dto.ProfileDTO;
-import tn.esprit.userservice.dto.UserPreferenceDTO;
+import tn.esprit.userservice.Dto.UserPreferenceDTO;
 
 import tn.esprit.userservice.Entities.User;
 import tn.esprit.userservice.Entities.Profile;

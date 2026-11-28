@@ -1,7 +1,7 @@
 
 package tn.esprit.userservice.Service;
 
-import tn.esprit.userservice.dto.UserPreferenceDTO;
+import tn.esprit.userservice.Dto.UserPreferenceDTO;
 
 import java.util.UUID;
 

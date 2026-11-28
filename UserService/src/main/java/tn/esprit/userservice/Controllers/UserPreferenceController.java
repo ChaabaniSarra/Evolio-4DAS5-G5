@@ -6,7 +6,7 @@ import lombok.RequiredArgsConstructor;
 
 import org.springframework.web.bind.annotation.*;
 
-import tn.esprit.userservice.dto.UserPreferenceDTO;
+import tn.esprit.userservice.Dto.UserPreferenceDTO;
 import tn.esprit.userservice.Service.UserPreferenceService;
 
 import java.util.UUID;
