@@ -6,7 +6,7 @@ The backend is a Maven multi-module project. Each Spring Boot service is indepen
 | --- | ---: | --- |
 | User | 8081 | `TP-projet-4DSI5` |
 | Course | 8082 | `course_db` |
-| Payment | 8083 | `payment_db` |
+| Marketplace | 8083 | `marketplace_db` |
 | Enrollment | 8084 | `enrollment_db` |
 | Quiz | 8085 | `quiz_db` |
 | Community | 8086 | `community_db` |
@@ -31,6 +31,6 @@ mvn clean package
 mvn -pl user-service spring-boot:run
 ```
 
-Run another module by replacing `user-service` with `course-service`, `payment-service`, `enrollment-service`, `quiz-service`, `community-service`, or `recommendation-service`.
+Run another module by replacing `user-service` with `course-service`, `marketplace-service`, `enrollment-service`, `quiz-service`, `community-service`, or `recommendation-service`.
 
 Every service exposes `GET /api/health`. Domain entities, repositories, and business endpoints are intentionally not scaffolded yet.

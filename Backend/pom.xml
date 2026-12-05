@@ -20,7 +20,7 @@
     <modules>
         <module>user-service</module>
         <module>course-service</module>
-        <module>payment-service</module>
+        <module>marketplace-service</module>
         <module>enrollment-service</module>
         <module>quiz-service</module>
         <module>community-service</module>
@@ -29,5 +29,18 @@
 
     <properties>
         <java.version>17</java.version>
+        <spring-cloud.version>2024.0.0</spring-cloud.version>
     </properties>
+    
+    <dependencyManagement>
+        <dependencies>
+            <dependency>
+                <groupId>org.springframework.cloud</groupId>
+                <artifactId>spring-cloud-dependencies</artifactId>
+                <version>${spring-cloud.version}</version>
+                <type>pom</type>
+                <scope>import</scope>
+            </dependency>
+        </dependencies>
+    </dependencyManagement>
 </project>
