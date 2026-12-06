@@ -27,6 +27,7 @@
         <module>recommendation-service</module>
         <module>eureka-server</module>
         <module>Gateway</module>
+        <module>messagerie-service</module>
     </modules>
 
     <properties>
